@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>AI Hashtag Studio</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="topbar">
+
+        <div class="brand">
+            <span class="brand-icon">#</span>
+            <span>Hashtag Studio</span>
+        </div>
+
+        <span class="badge">
+            AI POWERED
+        </span>
+
+    </header>
+
+
+    <main class="container">
+
+        <section class="hero">
+
+            <span class="eyebrow">
+                SOCIAL DISCOVERY TOOL
+            </span>
+
+            <h1>
+                Find the right
+                <span>hashtags.</span>
+            </h1>
+
+            <p>
+                Turn your content into a discoverable hashtag strategy
+                built around your audience and niche.
+            </p>
+
+        </section>
+
+
+        <section class="workspace">
+
+            <div class="input-panel">
+
+                <div class="section-title">
+                    <span>01</span>
+                    Your Content
+                </div>
+
+                <textarea
+                    id="content"
+                    placeholder="Paste your post, describe your content, or tell us what you're sharing..."
+                ></textarea>
+
+
+                <div class="section-title">
+                    <span>02</span>
+                    Platform
+                </div>
+
+                <div class="platforms">
+
+                    <button class="platform" data-platform="Instagram">
+                        Instagram
+                    </button>
+
+                    <button class="platform" data-platform="LinkedIn">
+                        LinkedIn
+                    </button>
+
+                    <button class="platform" data-platform="TikTok">
+                        TikTok
+                    </button>
+
+                    <button class="platform" data-platform="Facebook">
+                        Facebook
+                    </button>
+
+                    <button class="platform" data-platform="X">
+                        X
+                    </button>
+
+                </div>
+
+
+                <div class="section-title">
+                    <span>03</span>
+                    Niche
+                </div>
+
+                <input
+                    type="text"
+                    id="niche"
+                    placeholder="e.g. AI, fitness, travel, fashion"
+                >
+
+
+                <div class="bottom-row">
+
+                    <div class="count-field">
+
+                        <label for="count">
+                            Number of hashtags
+                        </label>
+
+                        <select id="count">
+
+                            <option value="">Choose</option>
+                            <option value="5">5</option>
+                            <option value="10">10</option>
+                            <option value="15">15</option>
+                            <option value="20">20</option>
+
+                        </select>
+
+                    </div>
+
+                    <button id="generateBtn">
+                        Generate Hashtags
+                        <span>→</span>
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <div class="result-panel">
+
+                <div class="result-top">
+
+                    <div>
+                        <span class="result-label">
+                            GENERATED SET
+                        </span>
+
+                        <h2>
+                            Your hashtag mix
+                        </h2>
+                    </div>
+
+                    <span id="countDisplay">
+                        0 tags
+                    </span>
+
+                </div>
+
+
+                <div id="result" class="hashtag-area">
+
+                    <div class="empty-state">
+
+                        <div class="hash-symbol">
+                            #
+                        </div>
+
+                        <p>
+                            Your hashtags will appear here.
+                        </p>
+
+                        <span>
+                            Build your set and let AI find your audience.
+                        </span>
+
+                    </div>
+
+                </div>
+
+
+                <div class="result-actions">
+
+                    <button
+                        id="copyBtn"
+                        style="display:none;"
+                    >
+                        Copy All
+                    </button>
+
+                    <button
+                        id="againBtn"
+                        style="display:none;"
+                    >
+                        Regenerate
+                    </button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <footer>
+        HASHTAG STUDIO · AI CONTENT DISCOVERY
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
